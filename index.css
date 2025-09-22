@@ -5,8 +5,46 @@
 html, body {
     margin: 0;
     padding: 0;
+    font-family: inter, san-serif;
 }
 
 nav > a {
     text-decoration: none;
+}
+
+.header-container{
+    background-color:#FFF7ED ;
+    padding-left: 26px;
+    padding-right: 26px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    height: 112px;
+}
+
+.site-name{
+    font-size: 25px;
+    font-weight: 900;
+    line-height: 40.27px;
+}
+
+.nav-element {
+    display: flex;
+    gap:0.8rem;
+}
+.navItem{
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 22.92px;
+}
+
+a{
+    text-decoration: none;
+    color:black
+}
+
+a:hover, a:active, a:focus{
+    text-decoration: none;
+    color:black;
 }

@@ -1,1 +1,1 @@
-export const navLinks=["Home","About","Vans"]
+export const navLinks=["About","Vans"]
