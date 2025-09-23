@@ -1,15 +1,30 @@
  
-.DS_*
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+
+# Local env files
+.env
+.env.local
+.env.*.local
+
+# Editor/IDE stuff
+.vscode/
+.idea/
+*.swp
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
-logs
-**/*.backup.*
-**/*.back.*
+logs/
 
-node_modules
-bower_components
-
-*.sublime*
-
-psd
-thumb
-sketch
