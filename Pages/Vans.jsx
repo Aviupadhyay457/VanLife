@@ -3,3 +3,5 @@ export default function Vans(){
         <h1>This is the vans page</h1>
     )
 }
+
+
